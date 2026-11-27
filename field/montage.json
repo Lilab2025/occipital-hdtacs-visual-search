@@ -1,0 +1,193 @@
+{
+  "solver_version": "3.2.6",
+  "headmodel_pipeline": "CHARM",
+  "headmodel_pipeline_version": "4.5.0",
+  "eeg_cap_filename": "EEG10-10_UI_Jurak_2007.csv",
+  "fields": "eE",
+  "solver_options": "-ksp_type cg -ksp_rtol 1e-10 -pc_type hypre -pc_hypre_type boomeramg -pc_hypre_boomeramg_coarsen_type HMIS",
+  "conductivities": [
+    {
+      "tag": 1,
+      "name": "WM",
+      "value_S_per_m": 0.126
+    },
+    {
+      "tag": 2,
+      "name": "GM",
+      "value_S_per_m": 0.275
+    },
+    {
+      "tag": 3,
+      "name": "CSF",
+      "value_S_per_m": 1.654
+    },
+    {
+      "tag": 4,
+      "name": "Bone",
+      "value_S_per_m": 0.01
+    },
+    {
+      "tag": 5,
+      "name": "Scalp",
+      "value_S_per_m": 0.465
+    },
+    {
+      "tag": 6,
+      "name": "Eye_balls",
+      "value_S_per_m": 0.5
+    },
+    {
+      "tag": 7,
+      "name": "Compact_bone",
+      "value_S_per_m": 0.008
+    },
+    {
+      "tag": 8,
+      "name": "Spongy_bone",
+      "value_S_per_m": 0.025
+    },
+    {
+      "tag": 9,
+      "name": "Blood",
+      "value_S_per_m": 0.6
+    },
+    {
+      "tag": 10,
+      "name": "Muscle",
+      "value_S_per_m": 0.16
+    },
+    {
+      "tag": 100,
+      "name": "Electrode_rubber",
+      "value_S_per_m": 29.4
+    },
+    {
+      "tag": 101,
+      "name": "el1",
+      "value_S_per_m": 29.4
+    },
+    {
+      "tag": 102,
+      "name": "el2",
+      "value_S_per_m": 29.4
+    },
+    {
+      "tag": 103,
+      "name": "el3",
+      "value_S_per_m": 29.4
+    },
+    {
+      "tag": 104,
+      "name": "el4",
+      "value_S_per_m": 29.4
+    },
+    {
+      "tag": 105,
+      "name": "el5",
+      "value_S_per_m": 29.4
+    },
+    {
+      "tag": 500,
+      "name": "Saline",
+      "value_S_per_m": 1.0
+    },
+    {
+      "tag": 501,
+      "name": "gel_sponge2",
+      "value_S_per_m": 1.0
+    },
+    {
+      "tag": 502,
+      "name": "gel_sponge3",
+      "value_S_per_m": 1.0
+    },
+    {
+      "tag": 503,
+      "name": "gel_sponge4",
+      "value_S_per_m": 1.0
+    },
+    {
+      "tag": 504,
+      "name": "gel_sponge5",
+      "value_S_per_m": 1.0
+    },
+    {
+      "tag": 505,
+      "name": "gel_sponge6",
+      "value_S_per_m": 1.0
+    }
+  ],
+  "anisotropy_type": "scalar",
+  "electrodes": [
+    {
+      "name": "Oz",
+      "channelnr": 1,
+      "definition": "plane",
+      "shape": "ellipse",
+      "dimensions": [
+        10.0,
+        10.0
+      ],
+      "thickness": [
+        5.0
+      ],
+      "current_A": 0.002
+    },
+    {
+      "name": "POz",
+      "channelnr": 2,
+      "definition": "plane",
+      "shape": "ellipse",
+      "dimensions": [
+        10.0,
+        10.0
+      ],
+      "thickness": [
+        5.0
+      ],
+      "current_A": -0.0005
+    },
+    {
+      "name": "O1",
+      "channelnr": 3,
+      "definition": "plane",
+      "shape": "ellipse",
+      "dimensions": [
+        10.0,
+        10.0
+      ],
+      "thickness": [
+        5.0
+      ],
+      "current_A": -0.0005
+    },
+    {
+      "name": "O2",
+      "channelnr": 4,
+      "definition": "plane",
+      "shape": "ellipse",
+      "dimensions": [
+        10.0,
+        10.0
+      ],
+      "thickness": [
+        5.0
+      ],
+      "current_A": -0.0005
+    },
+    {
+      "name": "Iz",
+      "channelnr": 5,
+      "definition": "plane",
+      "shape": "ellipse",
+      "dimensions": [
+        10.0,
+        10.0
+      ],
+      "thickness": [
+        5.0
+      ],
+      "current_A": -0.0005
+    }
+  ]
+}
